@@ -11,3 +11,5 @@ Partner at [OpeRH](https://operh.com.br/). Interested in mathematics, AI, Linux,
 <a href="https://github.com/pv-ca/linux-ops"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/en-linux-ops-dark.svg"><img src="assets/projects/en-linux-ops-light.svg" alt="linux-ops: Undo what your AI agent did to your Linux machine. Early development." width="50%"></picture></a><a href="https://github.com/pv-ca/flexoki-rams"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/en-flexoki-rams-dark.svg"><img src="assets/projects/en-flexoki-rams-light.svg" alt="Flexoki Rams: KDE Plasma 6 theme: Flexoki colors, Dieter Rams-inspired. Early development." width="50%"></picture></a>
 </p>
 
+
+Also: [skills](https://github.com/pv-ca/skills), the agent skills I use every day (`/expert`, `/expert-plan`), and [Acervo PVCA](https://pv-ca.github.io/acervo-pvca/en/), my personal film catalog.
